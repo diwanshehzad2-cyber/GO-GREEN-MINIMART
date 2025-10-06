@@ -1,0 +1,101 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Go Green Minimart</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f6fff6;
+      color: #2e7d32;
+    }
+    header {
+      background-color: #43a047;
+      color: white;
+      text-align: center;
+      padding: 2rem 1rem;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    section {
+      max-width: 900px;
+      margin: 2rem auto;
+      padding: 1rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+    h2 {
+      border-left: 5px solid #43a047;
+      padding-left: 10px;
+    }
+    a {
+      color: #388e3c;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #43a047;
+      color: white;
+      margin-top: 2rem;
+    }
+    .contact {
+      font-size: 1.2rem;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>GO GREEN MINIMART</h1>
+    <p>Your Friendly Neighborhood Grocery Store</p>
+  </header>  <section>
+    <h2>About Us</h2>
+    <p>Welcome to <strong>Go Green Minimart</strong>, your one-stop destination for fresh groceries, daily essentials, and eco-friendly products. We’re committed to providing top-quality items at the best prices — delivered right to your doorstep.</p>
+  </section>  <section>
+    <h2>Delivery Service</h2>
+    <p>Order easily and enjoy <strong>fast home delivery</strong> across the area. Call or WhatsApp us to place your order anytime!</p>
+  </section>  <section>
+    <h2>Location</h2>
+    <p>Find us on Google Maps:<br>
+    <a href="https://maps.app.goo.gl/gX1k7jYKTbwJyCcK9?g_st=awb" target="_blank">View Location</a></p>
+  </section>  <section>
+    <h2>Contact Us</h2>
+    <p class="contact">📞 <strong>050 233 1483</strong></p>
+  </section>  <section>
+    <h2>Gallery</h2>
+    <div class="gallery">
+      <img src="image1.jpg" alt="Inside view of Go Green Minimart" />
+      <img src="image2.jpg" alt="Snacks and candy section" />
+      <img src="image3.jpg" alt="Drinks and refrigerator area" />
+    </div>
+  </section>  <footer>
+    <p>💚 Go Green, Live Fresh!</p>
+  </footer>
+</body>
+</html>
